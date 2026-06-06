@@ -9,14 +9,14 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi-informational)
 ![License](https://img.shields.io/badge/License-MIT-brightgreen)
 
-**A production-grade, threaded, offline-first face recognition attendance system.**  
+**Threaded, offline-first face recognition attendance system.**  
 Designed for 24/7 kiosk deployment on edge devices including Raspberry Pi.
 
 </div>
 
 ---
 
-## ✨ Features
+##  Features
 
 - 🔍 **Real-time face recognition** using InsightFace Buffalo_S (512-d embeddings)
 - 🧵 **Multi-threaded pipeline** — Camera → Recognition → Attendance (no dropped frames)
@@ -32,7 +32,7 @@ Designed for 24/7 kiosk deployment on edge devices including Raspberry Pi.
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 Camera Thread
@@ -59,7 +59,7 @@ SQLite Database
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 face_attendance_system/
@@ -477,36 +477,18 @@ from core.attendance_engine import reset_cooldowns
 reset_cooldowns()
 ```
 
----
 
-## 🔮 Future Roadmap
 
-- [ ] Cloud sync via REST API (`core/sync_engine.py` stub ready)
-- [ ] Multi-camera support
-- [ ] Face anti-spoofing (liveness detection)
-- [ ] Web dashboard (FastAPI + React)
-- [ ] Mobile app push notifications
-- [ ] RFID / barcode hybrid enrollment
 
 ---
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "feat: add your feature"`
-4. Push to the branch: `git push origin feature/your-feature`
-5. Open a Pull Request
-
----
-
-## 📄 License
+##  License
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
 ---
 
-## 🙏 Acknowledgements
+##  Acknowledgements
 
 - [InsightFace](https://github.com/deepinsight/insightface) — state-of-the-art face analysis library
 - [OpenCV](https://opencv.org/) — computer vision framework
