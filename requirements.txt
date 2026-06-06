@@ -1,0 +1,17 @@
+# Core dependencies for Face Recognition Attendance System
+# Install with: pip install -r requirements.txt
+
+# Computer vision
+opencv-python>=4.8.0
+
+# Face recognition
+insightface>=0.7.3
+
+# ONNX inference runtime (CPU)
+onnxruntime>=1.16.0
+
+# Numerical computing
+numpy>=1.24.0
+
+# Optional: Raspberry Pi camera support
+# picamera2>=0.3.12   # Uncomment on Raspberry Pi OS
